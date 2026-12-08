@@ -18,7 +18,7 @@ An intermediate-level Python desktop application with a Tkinter GUI and local JS
 
 ## Run on Windows
 1. Extract the ZIP file.
-2. Open the extracted project folder in VS Code.
+2. Open the extracted project folder in PyCharm.
 3. Open Terminal in that folder.
 4. Run:
 
@@ -53,5 +53,6 @@ inventory_management_system_tkinter/
 ├── .gitignore
 ├── main.py
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+└── software_metaphor_log.md
 ```
